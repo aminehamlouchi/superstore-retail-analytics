@@ -1,0 +1,23 @@
+{
+  "research_question": "Does discount percentage influence profit in retail sales, and can machine learning help identify profitable order patterns?",
+  "raw_rows": 10800,
+  "clean_rows": 9994,
+  "rows_removed": 806,
+  "total_sales": 2297200.8603,
+  "total_profit": 286397.0217,
+  "mean_profit": 28.65689630778467,
+  "median_profit": 8.6665,
+  "mean_profit_margin": 0.12031392972104457,
+  "median_profit_margin": 0.27,
+  "mean_discount_percent": 15.62027216329798,
+  "profitable_order_rate": 0.8062837702621573,
+  "discount_profit_correlation": -0.21948745637176784,
+  "sales_profit_correlation": 0.4790643497377063,
+  "discount_regression_coefficient": -1.9977793955519105,
+  "regression_r2": 0.8115261931213523,
+  "regression_rmse": 0.20278712475333066,
+  "best_ml_model": "Decision Tree",
+  "best_ml_accuracy": 0.943577430972389,
+  "decision_tree_accuracy": 0.943577430972389,
+  "random_forest_accuracy": 0.936374549819928
+}
